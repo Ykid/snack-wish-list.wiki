@@ -6,7 +6,7 @@ needToken: **Yes**
 Request url:
 `api/wishItem/?listType={“outstanding” / “history” / “all”}`  
 Response:
- ```json
+ ```
  {
   “wishItems”:
   [
@@ -46,7 +46,7 @@ Response:
 Request url: `api/things`
 Method: **Get**  
 Response:  
-```json
+```
 {
   “wishItems”:
   [
@@ -86,7 +86,7 @@ Response:
 Request url: `api/wishItem`  
 Method: **Post**  
 Request body
-```json
+```
 {
   “name” : “crisps”,
   “quantity” : 2,
@@ -104,7 +104,7 @@ Response:
 Request url: `api/wishItem/markAsBrought`  
 Method: **Update**  
 Request body:  
-```json
+```
 {
   “objectIds”:
   [
@@ -121,7 +121,7 @@ Response:
 Request url: `api/wishItem/updateQuantity`
 Method: **Update**
 Request body:
-```json
+```
 {
   “objectId”: “123abc”,
   “addOrMinus”: “add” / minus“”
@@ -136,14 +136,14 @@ Response:
 Request url: `api/things/likeOrUnlike`  
 Method: **Put**  
 Request body:
-```json
+```
 {
   “objectId” : “123abc”,
   “liked” : true / false
 }
 ```
 Response:
-```sjon
+```
 {
   “result” : true / false
   “error” : “User already liked this item” / “User never like this item” // Only show up is result is false
