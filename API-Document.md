@@ -1,4 +1,4 @@
-# API Document #  
+# API Document  
 
 ### Get a list of items according to client’s requirement ###
 Method: **Get**  
